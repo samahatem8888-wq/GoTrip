@@ -1,0 +1,52 @@
+@*
+  Converted from pages/trip-planner.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Plan your trip";
+    ViewData["Page"] = "trip-planner";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/trip-planner.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      Your journey starts here
+     </span>
+     <h1>
+      Build your trip.
+     </h1>
+     <p>
+      Choose a destination, compare matching flight and hotel options, then create your day-by-day plan.
+     </p>
+     <div class="steps">
+      <span class="step active">
+       1. Destination
+      </span>
+      <span class="step">
+       2. Flight &amp; stay
+      </span>
+      <span class="step">
+       3. Your days
+      </span>
+      <span class="step">
+       4. Review
+      </span>
+     </div>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container" id="planner-app">
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/trip-planner.js"></script>
+}

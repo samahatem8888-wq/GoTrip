@@ -1,0 +1,58 @@
+@*
+  Converted from pages/flights.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Sample flights";
+    ViewData["Page"] = "flights";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/flights.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      Compare your options
+     </span>
+     <h1>
+      Sample flights.
+     </h1>
+     <p>
+      Explore example flight options. Choose a destination first to see matching routes in your trip plan.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="notice">
+      Demo information for university project use. Prices and schedules are illustrative, not live offers or confirmed bookings.
+     </div>
+     <div class="filter-row">
+      <select aria-label="Filter flights by destination" id="flight-destination">
+       <option value="">
+        All destinations
+       </option>
+      </select>
+      <select aria-label="Sort flights" id="flight-sort">
+       <option value="price">
+        Lowest price first
+       </option>
+       <option value="time">
+        Departure time
+       </option>
+      </select>
+     </div>
+     <div id="flight-list">
+     </div>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/flights.js"></script>
+}

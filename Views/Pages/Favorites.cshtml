@@ -1,0 +1,57 @@
+@*
+  Converted from pages/favorites.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Saved places";
+    ViewData["Page"] = "favorites";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/favorites.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      Your shortlist
+     </span>
+     <h1>
+      Saved places.
+     </h1>
+     <p>
+      Keep the destinations you would love to explore.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="grid grid-3" id="favorites-list">
+     </div>
+    </div>
+   </section>
+   <section class="section section-flush">
+    <div class="container">
+     <div class="section-heading">
+      <span class="eyebrow">
+       Your plans
+      </span>
+      <h2>
+       Saved trips.
+      </h2>
+      <p>
+       The itineraries you saved from the trip planner.
+      </p>
+     </div>
+     <div class="grid grid-3" id="saved-trips">
+     </div>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/favorites.js"></script>
+}

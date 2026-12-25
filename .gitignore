@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# GoTrip - what does not belong in the repository
+# ---------------------------------------------------------------------------
+
+# Build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+[Ll]ogs/
+*.binlog
+*.cache
+*.tmp
+*.pdb
+*.ilk
+
+# Visual Studio, VS Code, Rider
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# Test output
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Local settings: your own connection string or password, never committed
+appsettings.Local.json
+appsettings.*.Local.json
+*.env
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

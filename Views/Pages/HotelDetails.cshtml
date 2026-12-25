@@ -1,0 +1,25 @@
+@*
+  Converted from pages/hotel-details.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Hotel details";
+    ViewData["Page"] = "hotel-details";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/hotel-details.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="section">
+    <div class="container" id="hotel-detail">
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/hotel-details.js"></script>
+}

@@ -1,0 +1,58 @@
+@*
+  Converted from pages/hotels.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Sample hotels";
+    ViewData["Page"] = "hotels";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/hotels.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      Find your stay
+     </span>
+     <h1>
+      Places to stay.
+     </h1>
+     <p>
+      Compare sample hotels and choose a stay that suits your trip.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="notice">
+      Demo hotel information and estimated nightly prices. No live availability or booking is provided.
+     </div>
+     <div class="filter-row">
+      <select aria-label="Filter hotels by destination" id="hotel-destination">
+       <option value="">
+        All destinations
+       </option>
+      </select>
+      <select aria-label="Sort hotels" id="hotel-sort">
+       <option value="price">
+        Lowest price first
+       </option>
+       <option value="rating">
+        Highest rating
+       </option>
+      </select>
+     </div>
+     <div class="hotel-grid" id="hotel-list">
+     </div>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/hotels.js"></script>
+}

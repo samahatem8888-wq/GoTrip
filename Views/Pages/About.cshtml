@@ -1,0 +1,106 @@
+@*
+  Converted from pages/about.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "About GoTrip";
+    ViewData["Page"] = "about";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/about.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      The idea behind GoTrip
+     </span>
+     <h1>
+      Travel planning,
+      <br/>
+      made thoughtful.
+     </h1>
+     <p>
+      One place to discover destinations, compare sample travel options and shape a trip that feels like yours.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container about-story">
+     <div>
+      <span class="eyebrow">
+       Our purpose
+      </span>
+      <h2>
+       Make planning feel like part of the adventure.
+      </h2>
+      <p>
+       GoTrip is a student project concept designed to simplify the early stages of travel planning. It brings destination discovery, sample flight and hotel comparisons, and a personal itinerary into one connected experience.
+      </p>
+      <p>
+       The first version focuses on destinations inside Egypt and international travel, using sample data where live service integrations are not available.
+      </p>
+      <a class="btn btn-primary" href="trip-planner.html">
+       Plan a trip &#8599;
+      </a>
+     </div>
+     <img alt="Travel planning essentials" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"/>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container grid grid-3">
+     <article class="value-card">
+      <h3>
+       Discover
+      </h3>
+      <p>
+       Find destinations by travel style, region and estimated budget.
+      </p>
+     </article>
+     <article class="value-card">
+      <h3>
+       Compare
+      </h3>
+      <p>
+       Review illustrative flight and hotel options in one place.
+      </p>
+     </article>
+     <article class="value-card">
+      <h3>
+       Personalize
+      </h3>
+      <p>
+       Choose activities and arrange them across your travel days.
+      </p>
+     </article>
+    </div>
+   </section>
+   <section class="section section-flush">
+    <div class="container">
+     <div class="section-heading">
+      <span class="eyebrow">
+       From the GoTrip notebook
+      </span>
+      <h2>
+       Travel tips.
+      </h2>
+      <p>
+       A few small habits that make a trip easier, read from the GoTrip XML feed.
+      </p>
+     </div>
+     <div class="grid grid-3" id="travel-tips">
+      <p class="muted">
+       Loading tips...
+      </p>
+     </div>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/tips.js"></script>
+}

@@ -1,0 +1,36 @@
+@{
+    /* "" for the home page, "../" for everything inside /pages, so the relative
+       paths in the stylesheets, the scripts and the images stay exactly as they
+       were in the static HTML files. */
+    var prefix = ViewData["Prefix"] as string ?? string.Empty;
+}
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="GoTrip travel discovery and trip planning platform" name="description"/>
+  <title>
+   @ViewData["Title"] | GoTrip
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="@(prefix)favicon.svg" rel="icon" type="image/svg+xml"/>
+  <link href="@(prefix)css/global.css" rel="stylesheet"/>
+  @await RenderSectionAsync("Styles", required: false)
+ </head>
+ <body data-page="@ViewData["Page"]">
+  <div id="site-header">
+  </div>
+  @RenderBody()
+  <div id="site-footer">
+  </div>
+  <div aria-live="polite" class="toast" id="toast" role="status">
+  </div>
+  <script src="@(prefix)js/api.js">
+  </script>
+  <script src="@(prefix)js/common.js">
+  </script>
+  @await RenderSectionAsync("Scripts", required: false)
+ </body>
+</html>

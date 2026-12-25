@@ -1,0 +1,76 @@
+@*
+  Converted from pages/login.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Log in";
+    ViewData["Page"] = "login";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/auth.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      Your GoTrip account
+     </span>
+     <h1>
+      Log in.
+     </h1>
+     <p>
+      Keep your saved places and your itineraries in your own account.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <form class="form-card auth-card" id="login-form" novalidate="">
+      <div class="form-grid">
+       <div class="field">
+        <label for="login-email">
+         Email address
+        </label>
+        <input autocomplete="email" id="login-email" name="email" required="" type="email"/>
+        <small class="field-error" data-error-for="email">
+        </small>
+       </div>
+       <div class="field">
+        <label for="login-password">
+         Password
+        </label>
+        <input autocomplete="current-password" id="login-password" name="password" required="" type="password"/>
+        <small class="field-error" data-error-for="password">
+        </small>
+       </div>
+       <div class="form-message" role="status">
+       </div>
+       <div class="full">
+        <button class="btn btn-primary" type="submit">
+         Log in &#8599;
+        </button>
+       </div>
+      </div>
+      <p class="muted auth-switch">
+       No account yet?
+       <a href="register.html">
+        Create one
+       </a>
+       .
+      </p>
+      <p class="muted auth-switch">
+       Demo account: <strong>demo@@gotrip.test</strong> / <strong>Demo1234</strong>
+      </p>
+     </form>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/forms.js"></script>
+    <script src="../js/auth.js"></script>
+}

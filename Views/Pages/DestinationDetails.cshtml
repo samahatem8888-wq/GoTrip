@@ -1,0 +1,32 @@
+@*
+  Converted from pages/destination-details.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Destination details";
+    ViewData["Page"] = "destination-details";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/destination-details.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="section">
+    <div class="container" id="destination-detail">
+     <div class="empty-state">
+      Choose a destination from the
+      <a href="destinations.html">
+       destinations page
+      </a>
+      .
+     </div>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/destination-details.js"></script>
+}

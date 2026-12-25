@@ -1,0 +1,71 @@
+@*
+  Converted from pages/destinations.html.
+  The markup is the same as the static page; the shell around it (head,
+  navigation placeholders, footer, scripts) now lives in Views/Shared/_Layout.cshtml.
+*@
+@{
+    ViewData["Title"] = "Explore destinations";
+    ViewData["Page"] = "destinations";
+    ViewData["Prefix"] = "../";
+}
+
+@section Styles {
+    <link href="../css/destinations.css" rel="stylesheet"/>
+}
+
+<main>
+   <section class="page-hero">
+    <div class="container">
+     <span class="eyebrow">
+      Find your somewhere
+     </span>
+     <h1>
+      Explore destinations.
+     </h1>
+     <p>
+      Browse places in Egypt and around the world, then build a trip around what you love.
+     </p>
+    </div>
+   </section>
+   <section class="section">
+    <div class="container">
+     <div class="filter-row">
+      <input aria-label="Search destinations by city or country" id="destination-search" placeholder="Search a city or country..." type="search"/>
+      <select aria-label="Travel style filter" id="destination-type">
+       <option value="">
+        All travel styles
+       </option>
+       <option>
+        Beach
+       </option>
+       <option>
+        Culture
+       </option>
+       <option>
+        City
+       </option>
+      </select>
+      <select aria-label="Budget filter" id="destination-budget">
+       <option value="">
+        Any budget
+       </option>
+       <option>
+        Budget
+       </option>
+       <option>
+        Mid-range
+       </option>
+       <option>
+        Premium
+       </option>
+      </select>
+     </div>
+     <div class="grid grid-3" id="destination-list">
+     </div>
+    </div>
+   </section>
+  </main>
+
+@section Scripts {
+    <script src="../js/destinations.js"></script>
+}

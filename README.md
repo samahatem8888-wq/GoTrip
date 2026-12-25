@@ -17,7 +17,11 @@ C# file, and `AUDIT.md` records the review pass over the code.
 | Data access | Entity Framework Core 8 with `Pomelo.EntityFrameworkCore.MySql` |
 | Database | MySQL (11 tables, created by `database/gotrip.sql`) |
 | Login | Cookie authentication, bcrypt password hashes (`BCrypt.Net-Next`) |
-| Front end | Razor views, plain CSS and JavaScript in `wwwroot/` (no framework, no build step) |
+| HTML | Razor views in `Views/` - 13 page views plus the shared layout in `Views/Shared/_Layout.cshtml`, which holds the head, header and footer of every page |
+| CSS | 13 stylesheets in `wwwroot/css/` - `global.css` (the shared design system: colours, type, layout, buttons, cards) plus one for each page |
+| JavaScript | 15 scripts in `wwwroot/js/` - a shared `fetch` layer for the JSON endpoints (`api.js`), helpers (`common.js`, `forms.js`, `auth.js`) and one script per page; `tips.js` reads the XML tips feed with `XMLHttpRequest` |
+
+The front end is plain HTML, CSS and JavaScript, served by ASP.NET Core MVC: the Razor views render the HTML, and the stylesheets and scripts live in `wwwroot/`. There is no CSS framework, no JavaScript framework and no build step.
 
 ## What it does
 
